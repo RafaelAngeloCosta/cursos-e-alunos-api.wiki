@@ -1,5 +1,3 @@
-Welcome to the cursos-e-alunos-api wiki!
-
 **🏫 Título**
 ## **Sistema de Gerenciamento de Cursos, Alunos e Matrículas**
 
