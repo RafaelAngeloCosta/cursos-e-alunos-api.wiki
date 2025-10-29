@@ -1,35 +1,39 @@
-💾 RNF01 - Persistência em Memória
+⚙️ Eficiência de Performance
 
-Descrição: O sistema deve armazenar todos os dados (alunos, funcionários, cursos, matrículas) exclusivamente em memória durante a execução da aplicação, sem uso de banco de dados externo ou arquivos.
-Critério: Todos os dados são perdidos ao reiniciar a aplicação.
-Justificativa: Facilitar testes, prototipação e garantir agilidade no desenvolvimento.
+Testar se todas as operações da API (cadastro, consulta, matrícula, autenticação) respondem em até 2 segundos, mesmo sob carga moderada de requisições simultâneas.
 
-🔐 RNF02 - Autenticação Segura com JWT
+🔗 Compatibilidade
 
-Descrição: O sistema deve utilizar autenticação baseada em token JWT para proteger todos os endpoints sensíveis, diferenciando permissões de aluno e funcionário.
-Critério: Endpoints protegidos exigem token JWT válido no header Authorization, e o sistema deve validar o perfil do usuário para cada operação.
-Justificativa: Garantir segurança, controle de acesso e segregação de funções.
+Testar o funcionamento da API em diferentes ambientes de execução Node.js.
 
-📘 RNF03 - Documentação Interativa com Swagger
+Validar a compatibilidade com diferentes ferramentas de consumo de API, como Postman, Swagger UI e curl.
 
-Descrição: O sistema deve disponibilizar documentação completa, interativa e atualizada dos endpoints via Swagger, incluindo exemplos de requisição e resposta, status code e modelos de dados.
-Critério: A documentação deve estar acessível no endpoint /docs e refletir fielmente a implementação da API.
-Justificativa: Facilitar o uso, integração e manutenção da API por desenvolvedores.
+🧭 Usabilidade
 
-🧱 RNF04 - Estrutura Modular e em Camadas
+Verificar se a documentação Swagger está clara, completa e permite fácil entendimento e uso dos endpoints por desenvolvedores.
 
-Descrição: O sistema deve ser organizado em camadas separadas de rotas, controladores, serviços e modelos, promovendo modularidade e separação de responsabilidades.
-Critério: Cada camada deve conter apenas a lógica correspondente, facilitando manutenção e evolução do código.
-Justificativa: Melhor organização, escalabilidade e clareza do projeto.
+Validar se as mensagens de erro retornadas pela API são compreensíveis e orientam o usuário para a correção adequada.
 
-⚡ RNF05 - Tempo de Resposta
+🔁 Confiabilidade
 
-Descrição: O sistema deve responder a qualquer requisição em até 2 segundos, considerando o contexto de uso em memória.
-Critério: Operações de cadastro, consulta, matrícula e autenticação devem ser processadas rapidamente.
-Justificativa: Garantir boa experiência de uso e agilidade nas operações.
+Realizar testes de repetição de operações (ex: múltiplos cadastros, consultas e matrículas) para garantir que o sistema não apresente falhas ou comportamentos inesperados.
 
-✅ RNF06 - Validação de Dados
+Testar a tolerância a falhas, simulando requisições inválidas e verificando se a API responde adequadamente sem comprometer o funcionamento.
 
-Descrição: O sistema deve validar todos os dados recebidos nas requisições, garantindo que os campos obrigatórios estejam presentes e corretos.
-Critério: Rejeitar requisições com dados ausentes ou inválidos, retornando mensagens de erro apropriadas.
-Justificativa: Garantir integridade e confiabilidade das informações.
+🔒 Segurança
+
+Testar se endpoints protegidos rejeitam requisições sem token JWT ou com token inválido.
+
+Verificar se as permissões de acesso (aluno x funcionário) são respeitadas em todos os endpoints protegidos.
+
+🧩 Manutenibilidade
+
+Validar se a separação em camadas (rotas, controladores, serviços e modelos) permite fácil alteração e correção de funcionalidades sem impacto em outras partes do sistema.
+
+💻 Portabilidade
+
+Testar a instalação e execução da API em diferentes sistemas operacionais (Windows, Linux) e versões do Node.js suportadas.
+
+🎯 Eficácia
+
+Verificar se os usuários (aluno e funcionário) conseguem atingir seus objetivos — cadastro, login, matrícula e consulta — de forma completa e correta, conforme as regras de negócio implementadas.
