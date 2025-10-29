@@ -1,39 +1,39 @@
-⚙️ Eficiência de Performance
+⚙️ RNF01 - Eficiência de Performance
 
 Testar se todas as operações da API (cadastro, consulta, matrícula, autenticação) respondem em até 2 segundos, mesmo sob carga moderada de requisições simultâneas.
 
-🔗 Compatibilidade
+🔗 RNF02 - Compatibilidade
 
 Testar o funcionamento da API em diferentes ambientes de execução Node.js.
 
 Validar a compatibilidade com diferentes ferramentas de consumo de API, como Postman, Swagger UI e curl.
 
-🧭 Usabilidade
+🧭 RNF03 - Usabilidade
 
 Verificar se a documentação Swagger está clara, completa e permite fácil entendimento e uso dos endpoints por desenvolvedores.
 
 Validar se as mensagens de erro retornadas pela API são compreensíveis e orientam o usuário para a correção adequada.
 
-🔁 Confiabilidade
+🔁 RNF04 - Confiabilidade
 
 Realizar testes de repetição de operações (ex: múltiplos cadastros, consultas e matrículas) para garantir que o sistema não apresente falhas ou comportamentos inesperados.
 
 Testar a tolerância a falhas, simulando requisições inválidas e verificando se a API responde adequadamente sem comprometer o funcionamento.
 
-🔒 Segurança
+🔒 RNF05 - Segurança
 
 Testar se endpoints protegidos rejeitam requisições sem token JWT ou com token inválido.
 
 Verificar se as permissões de acesso (aluno x funcionário) são respeitadas em todos os endpoints protegidos.
 
-🧩 Manutenibilidade
+🧩 RNF06 - Manutenibilidade
 
 Validar se a separação em camadas (rotas, controladores, serviços e modelos) permite fácil alteração e correção de funcionalidades sem impacto em outras partes do sistema.
 
-💻 Portabilidade
+💻 RNF07 - Portabilidade
 
 Testar a instalação e execução da API em diferentes sistemas operacionais (Windows, Linux) e versões do Node.js suportadas.
 
-🎯 Eficácia
+🎯 RNF08 - Eficácia
 
 Verificar se os usuários (aluno e funcionário) conseguem atingir seus objetivos — cadastro, login, matrícula e consulta — de forma completa e correta, conforme as regras de negócio implementadas.
