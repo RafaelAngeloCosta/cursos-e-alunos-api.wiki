@@ -206,9 +206,9 @@
 
 | Passos | Ação | Resultados Esperados |
 |--------|------|----------------------|
-| Passo 1 | Funcionário envia **GET** para `/cursos` e `/alunos` | Retorno de todos os cursos e alunos cadastrados |
+| Passo 1 | Funcionário envia **GET** para `/cursos` e `/alunos` | Retorno de erro informando Acesso negado (**status 403**) |
 
-**Pós-Condições:** Funcionário visualiza todos os dados cadastrados.
+**Pós-Condições:** Funcionário não visualiza os cursos que o aluno está matriculado.
 
 ---
 
